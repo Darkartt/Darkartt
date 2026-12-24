@@ -21,7 +21,7 @@ Judges on Code4rena and Sherlock have accepted seven of my findings: two High an
 
 | Review | Where | Result |
 | --- | --- | --- |
-| [Pear Protocol V1](https://github.com/shieldify-security/audits-portfolio/blob/main/reports/PearLabs-V1-Security-Review.pdf) | Shieldify, private review by two auditors | Report published |
+| [Pear Protocol V1](https://github.com/shieldify-security/audits-portfolio/blob/main/reports/PearLabs-V1-Security-Review.pdf) | Shieldify, review by two auditors | Report published |
 | [AI Arena](https://code4rena.com/reports/2024-02-ai-arena) | Code4rena, solo | 2 High, 1 Medium |
 | [NOYA](https://code4rena.com/@Velislav4o) | Code4rena, solo | 1 Medium |
 | [Hubble Exchange](https://www.0xdarkart.xyz/portfolio/sherlock-contests) | Sherlock, solo | 1 Medium |
